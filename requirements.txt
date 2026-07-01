@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+playwright
+requests
+beautifulsoup4
+lxml
+openpyxl
+pandas
+tqdm
+fake-useragent
+python-slugify
+Pillow
+aiofiles
